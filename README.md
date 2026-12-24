@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Library Management System
 
 Standalone desktop application (Python + CustomTkinter + SQLite) with offline AI search.
@@ -38,3 +39,7 @@ python -m unittest discover -s tests -t .
 
 ## Configuration
 Loan period, renewals, limits and fine rate are in `app/config.py`.
+=======
+# Library-Management-System
+Desktop Library Management System in Python with offline AI semantic search, borrowing, fines, reservations and reports.
+>>>>>>> f63b0db553c1aa9682ec744227a5cf38a016fded
